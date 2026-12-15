@@ -1,34 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.BorderPane?>
-<?import javafx.scene.text.Font?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
 
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="edu.marcos.tutorialcl.examen_mcv.controladores.layoutPrincipal"
+            fx:id="layoutPrincipal"
+            prefWidth="600" prefHeight="400">
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
-   <top>
-      <Label prefHeight="34.0" prefWidth="246.0" text="Portal de acceso " BorderPane.alignment="CENTER">
-         <BorderPane.margin>
-            <Insets left="20.0" right="380.0" top="23.0" />
-         </BorderPane.margin>
-         <font>
-            <Font name="System Bold" size="23.0" />
-         </font>
-      </Label>
-   </top>
-   <right>
-      <Button mnemonicParsing="false" onAction="#CerrarSesion" text="Cerrar Sesión" BorderPane.alignment="CENTER">
-         <BorderPane.margin>
-            <Insets bottom="375.0" right="20.0" />
-         </BorderPane.margin>
-         <font>
-            <Font size="14.0" />
-         </font>
-         <padding>
-            <Insets bottom="3.0" left="20.0" right="20.0" top="3.0" />
-         </padding>
-      </Button>
-   </right>
+    <top>
+        <HBox spacing="20" alignment="CENTER">
+
+            <Label text="Portal de acceso"/>
+
+            <Button fx:id="btnCerrarSesion"
+                    text="Cerrar sesión"
+                    disable="true"
+                    onAction="#cerrarSesion"/>
+
+        </HBox>
+    </top>
+
 </BorderPane>
