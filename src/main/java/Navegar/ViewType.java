@@ -13,7 +13,6 @@ public enum ViewType {
         ArchivoFXML = archivoFXML;
         Titulo = titulo;
     }
-
     public String getArchivoFXML() {
         return Carpeta_VISTAS + ArchivoFXML;
     }

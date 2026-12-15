@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
 
-<VBox xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="edu.marcos.tutorialcl.examen_mcv.controladores.bienvenida"
-      alignment="CENTER" spacing="15">
+<VBox alignment="CENTER" prefHeight="216.0" prefWidth="325.0" spacing="15" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="edu.marcos.tutorialcl.examen_mcv.controladores.bienvenida">
 
-    <Label fx:id="lblBienvenida"/>
+    <Label fx:id="lblBienvenida" />
 
 </VBox>

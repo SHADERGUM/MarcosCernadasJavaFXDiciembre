@@ -27,18 +27,14 @@ public class NavigationManager {
 
     public void navegarA(ViewType destino) {
 
-        URL ubicacion = NavigationManager.class
-                .getResource(destino.getRutaFXML());
-
+        URL ubicacion = NavigationManager.class.getResource(destino.getArchivoFXML());
         if (ubicacion == null) {
             throw new IllegalStateException(
-                    "No existe el FXML: " + destino.getRutaFXML());
+                    "No existe el FXML: " + destino.getArchivoFXML());
         }
 
         FXMLLoader loader = new FXMLLoader(ubicacion);
-
         final Parent nuevaVista;
-
         try {
             nuevaVista = loader.load();
         } catch (IOException ex) {
