@@ -1,4 +1,4 @@
-package edu.marcos.tutorialcl.examen_mcv;
+package edu.marcos.tutorialcl.examen_mcv.controladores;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;

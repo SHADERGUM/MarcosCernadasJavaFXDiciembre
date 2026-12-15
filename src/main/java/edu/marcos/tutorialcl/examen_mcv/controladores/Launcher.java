@@ -1,9 +1,6 @@
-package edu.marcos.tutorialcl.examen_mcv;
+package edu.marcos.tutorialcl.examen_mcv.controladores;
 
 import javafx.application.Application;
 
 public class Launcher {
-    public static void main(String[] args) {
-        Application.launch(HelloApplication.class, args);
-    }
 }
