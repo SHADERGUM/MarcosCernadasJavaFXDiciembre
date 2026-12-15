@@ -1,4 +1,4 @@
 package Navegar;
 
-public enum NavigationAware {
+public interface NavigationAware {
 }

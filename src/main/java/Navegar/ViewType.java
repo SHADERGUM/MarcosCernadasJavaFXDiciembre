@@ -1,4 +1,4 @@
 package Navegar;
 
-public interface ViewType {
+public enum ViewType {
 }
