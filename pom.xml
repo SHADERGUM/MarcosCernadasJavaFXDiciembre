@@ -61,7 +61,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                edu.marcos.tutorialcl.examen_mcv/edu.marcos.tutorialcl.examen_mcv.controladores.HelloApplication
+                                edu.marcos.tutorialcl.examen_mcv/edu.marcos.tutorialcl.examen_mcv.controladores.bienvenida
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
